@@ -1,0 +1,37 @@
+body {
+  background-color: lightgreen;
+  font-family: Arial, sans-serif;
+}
+.alert-box {
+  background-color: orange;
+  color: blue;
+  fon-weight: bold;
+  border: 2px solid black;
+}
+.main-heading {
+  background-color: lightblue;
+  color: darkgreen;
+  font-weight: bold;
+  border: 2px solid black;
+}
+.box {
+  width: 50%;
+  border: 15px dashed blue;
+  padding: 60px;
+  margin: 20px;
+}
+.col1 { 
+	background: #5585b5; 
+}
+	
+.col2 { 
+	background: #53a8b6; 
+}
+
+.col3 { 
+	background: #79c2d0; 
+}
+
+.col4 { 
+	background: #bbe4e9; 
+}
