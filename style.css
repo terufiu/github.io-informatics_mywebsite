@@ -1,37 +1,67 @@
+
 body {
-  background-color: lightgreen;
+  background-color: #cad2c5;
   font-family: Arial, sans-serif;
+  color: #2f3e46;
+  margin: 30px;
 }
-.alert-box {
-  background-color: orange;
-  color: blue;
-  fon-weight: bold;
-  border: 2px solid black;
-}
+
 .main-heading {
-  background-color: lightblue;
-  color: darkgreen;
+  background-color: #354f52;
+  color: white;
+  font-size: 36px;
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #354f52;
+}
+
+h3 {
+  color: #52796f;
+}
+
+a {
+  color: #354f52;
   font-weight: bold;
-  border: 2px solid black;
+  text-decoration: underline;
 }
+
 .box {
-  width: 50%;
-  border: 15px dashed blue;
-  padding: 60px;
-  margin: 20px;
-}
-.col1 { 
-	background: #5585b5; 
-}
-	
-.col2 { 
-	background: #53a8b6; 
+  border: 2px solid #84a98c;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0px;
+  box-shadow: 2px 2px 5px #84a98c;
 }
 
-.col3 { 
-	background: #79c2d0; 
+.col1 {
+  background-color: white;
 }
 
-.col4 { 
-	background: #bbe4e9; 
+.col2 {
+  background-color: white;
+}
+
+.col3 {
+  background-color: white;
+}
+
+.col4 {
+  background-color: white;
+}
+
+.my-work {
+  margin: 20px 0px;
+}
+
+.work-card {
+  background-color: white;
+  border: 2px solid #84a98c;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0px;
+  box-shadow: 2px 2px 5px #84a98c;
 }
